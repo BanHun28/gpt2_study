@@ -1,0 +1,161 @@
+# =============================================================================
+# 🍎 Apple Silicon GPT-2 프로젝트 .gitignore
+# =============================================================================
+
+# 📦 Python 가상환경
+gpt2_env/
+venv/
+.venv/
+env/
+.env/
+
+# 🤖 모델 파일 (용량이 크므로 제외)
+*.pt
+*.pth
+*.model
+*.bin
+*.safetensors
+model_*.pt
+checkpoint_*.pt
+
+# 📚 학습 데이터 (자동 다운로드 가능)
+input.txt
+data/
+dataset/
+*.txt
+*.jsonl
+*.csv
+
+# 🐍 Python 캐시 및 바이트코드
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 🧪 테스트 관련
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+pytest.ini
+
+# 📊 결과 및 로그 파일
+*.log
+logs/
+*.csv
+*.json
+gpt2_session_*.json
+batch_test_results_*.json
+batch_test_results_*.csv
+custom_batch_*.csv
+results/
+outputs/
+runs/
+
+# 🖥️ 시스템 파일
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# 🛠️ IDE 및 에디터 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.spyderproject
+.spyproject
+.ropeproject
+
+# 🔐 환경 변수 및 설정
+.env
+.env.local
+.env.*.local
+config.local.py
+secrets.py
+
+# 📈 Jupyter Notebook 체크포인트
+.ipynb_checkpoints/
+
+# 🔄 Git 관련
+.git/
+*.orig
+
+# 🚀 배포 관련
+.netlify/
+.vercel/
+
+# 🧠 ML/AI 관련 임시 파일
+wandb/
+mlruns/
+.mlflow/
+tensorboard_logs/
+lightning_logs/
+
+# 💾 백업 파일
+*.bak
+*.backup
+*~
+
+# 🔧 기타 임시 파일
+tmp/
+temp/
+.tmp/
+.temp/
+*.tmp
+*.temp
+
+# ⚡ Apple Silicon 특화
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# 📱 macOS 관련
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# =============================================================================
+# 포함할 파일들 (명시적으로 추가)
+# =============================================================================
+!requirements.txt
+!setup.sh
+!run.sh
+!test.sh
+!README.md
+!*.py
+!*.md
